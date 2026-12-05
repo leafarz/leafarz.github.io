@@ -56,7 +56,9 @@ I've worked across many areas such as game frameworks and systems, AI, UI, input
 # Experience
 
 <h2>
-  <span style="float:left;">Nightlamp Studios</span>
+  <span style="float:left;">
+    <a href="https://nightlampstudios.com/" target="_blank" rel="noopener noreferrer">Nightlamp Studios</a>
+  </span>
   <span style="float:right;">
     <span class="co-sublabel">May 2025 to Current</span>
   </span>
@@ -78,7 +80,7 @@ I've worked across many areas such as game frameworks and systems, AI, UI, input
   - Isometric action RPG co-developed with my colleague as an indie project. It is currently in early development.
   - Developed with UE5.6 and fully utilizing GAS, motion matching, state trees and gameplay camera system
   - Developed the core game framework, enemy AI, inventory & equipment system, loadouts, skill tree system, UI and VFX using Niagara system.
-  - Link: <a href="https://nightlampstudios.com/" target="_blank" rel="noopener noreferrer">Phobos</a>
+  - Link: <a href="https://nightlampstudios.com/#the-game" target="_blank" rel="noopener noreferrer">Phobos</a>
 
 
 <h2>
