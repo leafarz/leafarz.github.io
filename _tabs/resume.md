@@ -18,7 +18,7 @@ order: 2
 # Summary
 I'm a game developer with 11 years of experience, primarily working in Unreal Engine using both C++ and Blueprints.
 
-I’ve worked across many areas such as game frameworks and systems, AI, UI, input, editor tools, animation, build pipelines and backend integration. I enjoy building game frameworks and systems the most.
+I've worked across many areas such as game frameworks and systems, AI, UI, input, editor tools, animation, build pipelines and backend integration. I enjoy building game frameworks and systems the most.
 
 
 <br>
@@ -78,7 +78,7 @@ I’ve worked across many areas such as game frameworks and systems, AI, UI, inp
   - Isometric action RPG co-developed with my colleague as an indie project. It is currently in early development.
   - Developed with UE5.6 and fully utilizing GAS, motion matching, state trees and gameplay camera system
   - Developed the core game framework, enemy AI, inventory & equipment system, loadouts, skill tree system, UI and VFX using Niagara system.
-  - Link: <a href="/projects/phobos/" target="_blank" rel="noopener noreferrer">Phobos</a>
+  - Link: <a href="https://nightlampstudios.com/" target="_blank" rel="noopener noreferrer">Phobos</a>
 
 
 <h2>
@@ -415,4 +415,3 @@ I’ve worked across many areas such as game frameworks and systems, AI, UI, inp
   - Joined Game On! - A month long game dev competition 
     - Grav - Won 1st place (2012) 
     - Crimson - Won 1st place mobile division (2013)
-
